@@ -136,8 +136,8 @@ function App() {
               </a>
             </li>
             <li>
-              <a href="https://accounts.journeyapps.com/portal" target="_blank" rel="noopener noreferrer">
-                PowerSync Dashboard Portal
+              <a href="https://dashboard.powersync.com" target="_blank" rel="noopener noreferrer">
+                PowerSync Dashboard
               </a>
             </li>
             <li>
