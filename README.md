@@ -47,7 +47,7 @@ To run the hosted versions of PowerSync + Supabase, follow the steps below.
 
 | Tool/Service     | Version / Info             | Notes                                                  |
 |------------------|----------------------------|--------------------------------------------------------|
-| PowerSync        | Active account required    | [Sign up here](https://accounts.journeyapps.com/portal/powersync-signup)             |
+| PowerSync        | Active account required    | [Sign up here](https://accounts.powersync.com/portal/powersync-signup)             |
 | Supabase         | Active project/account     | [Sign up here](https://supabase.com/dashboard/sign-up)                   |
 
 ### Backend Setup
@@ -80,7 +80,7 @@ If you prefer using the Supabase CLI to develop the database locally and push it
 
 #### 2. Setup PowerSync Instance and Connect to Supabase
 
-1. In the [PowerSync dashboard](https://powersync.journeyapps.com/), create a new PowerSync instance:
+1. In the [PowerSync dashboard](https://dashboard.powersync.com/), create a new PowerSync instance:
    - Right-click on 'PowerSync Project' in the project tree on the left and click "Create new instance"
    - Pick a name for the instance e.g. "PowerSyncDemoInstance" and proceed.
 
@@ -99,7 +99,7 @@ If you prefer using the Supabase CLI to develop the database locally and push it
 
 See [PowerSync CLI docs](https://docs.powersync.com/tools/cli).
 
-If you don't have a PowerSync account yet, [sign up here](https://accounts.journeyapps.com/portal/powersync-signup).
+If you don't have a PowerSync account yet, [sign up here](https://accounts.powersync.com/portal/powersync-signup).
 
 1. **Authenticate:**
    ```bash
@@ -129,7 +129,7 @@ If you don't have a PowerSync account yet, [sign up here](https://accounts.journ
 This project uses [Sync Streams](https://docs.powersync.com/sync/streams/overview) to define which data syncs to which users.
 
 1. Open the [sync-config.yaml](sync-config.yaml) in this repo and copy the contents.
-2. In the [PowerSync dashboard](https://powersync.journeyapps.com/), paste that into the sync configuration editor panel.
+2. In the [PowerSync dashboard](https://dashboard.powersync.com/), paste that into the sync configuration editor panel.
 3. Click the "Deploy" button and select your PowerSync instance from the drop-down list.
 
 #### 4. Set environment variables
@@ -154,7 +154,7 @@ For Supabase, you can get both settings directly from:
 - VITE_SUPABASE_PUBLISHABLE_KEY - copy the **publishable** key (`sb_publishable_...`) from [API Keys](https://supabase.com/dashboard/project/_/settings/api-keys)
 
 For PowerSync, follow these steps:
-1. Go to your [PowerSync Dashboard](https://powersync.journeyapps.com/)
+1. Go to your [PowerSync Dashboard](https://dashboard.powersync.com/)
 2. Navigate to your PowerSync instance
 3. Copy the "Instance URL" for `VITE_POWERSYNC_URL`
 
